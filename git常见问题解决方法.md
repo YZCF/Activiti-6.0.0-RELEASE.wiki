@@ -7,6 +7,6 @@
 解决方法：\
 执行：\
 1、rm -rf .git（如已执行git add .）\
-2、git config --gobal core.autocrlf false\
+2、git config --global core.autocrlf false\
 3、git init\
 4、git add .
